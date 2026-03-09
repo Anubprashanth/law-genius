@@ -66,17 +66,16 @@ export default function Home() {
       hoverBorder: 'hover:border-rose-200',
     },
     {
-      title: 'Case Tracker',
-      description: 'Track your legal cases and court proceedings.',
-      icon: Gavel,
-      href: '/case-tracker',
-      color: 'indigo',
-      bgColor: 'bg-indigo-50',
-      iconColor: 'text-indigo-600',
-      borderColor: 'border-indigo-100',
-      hoverBorder: 'hover:border-indigo-200',
-      comingSoon: true,
-    },
+  title: 'AI Lawyer',
+  description: 'NLP Driven Framework For Predictive Legal Judgment Analysis.',
+  icon: MessageSquare,
+  href: '/ai-lawyer',
+  color: 'indigo',
+  bgColor: 'bg-indigo-50',
+  iconColor: 'text-indigo-600',
+  borderColor: 'border-indigo-100',
+  hoverBorder: 'hover:border-indigo-200',
+},
   ];
 
   return (
@@ -227,14 +226,14 @@ export default function Home() {
               <div className="p-1.5 bg-gradient-to-br from-orange-500 to-amber-500 rounded-lg">
                 <Scale className="w-4 h-4 text-white" />
               </div>
-              <span className="font-semibold text-neutral-900">VidhiSetu</span>
+              <span className="font-semibold text-neutral-900">Law Genius</span>
             </div>
             
             <p className="text-sm text-neutral-500 text-center">
               For educational purposes only • Consult a lawyer for legal advice
             </p>
             
-            <p className="text-sm text-neutral-400">© 2026 VidhiSetu</p>
+            <p className="text-sm text-neutral-400">© 2026 Law Genius</p>
           </div>
         </div>
       </footer>

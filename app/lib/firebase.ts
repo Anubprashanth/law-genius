@@ -1,22 +1,22 @@
-import { initializeApp, getApps } from 'firebase/app';
-import { getAuth, GoogleAuthProvider } from 'firebase/auth';
-import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager } from 'firebase/firestore';
+import { initializeApp, getApps } from "firebase/app";
+import { getAuth, GoogleAuthProvider } from "firebase/auth";
+import { initializeFirestore, persistentLocalCache, persistentMultipleTabManager } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyD71dkZaATyml3fmzd3UWpiLL44yM1ZK7s",
-  authDomain: "vidhisetu-852a6.firebaseapp.com",
-  projectId: "vidhisetu-852a6",
-  storageBucket: "vidhisetu-852a6.firebasestorage.app",
-  messagingSenderId: "814661822403",
-  appId: "1:814661822403:web:8129ab94bd317dd55fff76",
-  measurementId: "G-Q5T51ZPZ9Z"
+  apiKey: "AIzaSyDZR5zl5cB0h7fZSbhycwoPyd8-XkTRBDA",
+  authDomain: "vidhisetu-1f0e8.firebaseapp.com",
+  projectId: "vidhisetu-1f0e8",
+  storageBucket: "vidhisetu-1f0e8.firebasestorage.app",
+  messagingSenderId: "180236427016",
+  appId: "1:180236427016:web:c1f49fe6a4530765d156bd",
+  measurementId: "G-EVMVE6S3GE"
 };
 
 // Initialize Firebase
 const app = getApps().length === 0 ? initializeApp(firebaseConfig) : getApps()[0];
+
 const auth = getAuth(app);
 
-// Initialize Firestore with persistent cache (modern approach)
 const db = initializeFirestore(app, {
   localCache: persistentLocalCache({
     tabManager: persistentMultipleTabManager()

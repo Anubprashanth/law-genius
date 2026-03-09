@@ -14,12 +14,13 @@ export function Navbar() {
   const router = useRouter();
 
   const navLinks = [
-    { name: 'AI Chat', href: '/chat' },
-    { name: 'Document Analyzer', href: '/document-analyzer' },
-    { name: 'Legal Forms', href: '/legal-forms' },
-    { name: 'Case Search', href: '/case-search' },
-    { name: 'Know Your Rights', href: '/know-your-rights' },
-  ];
+  { name: 'AI Chat', href: '/chat' },
+  { name: 'Document Analyzer', href: '/document-analyzer' },
+  { name: 'Legal Forms', href: '/legal-forms' },
+  { name: 'Case Search', href: '/case-search' },
+  { name: 'Know Your Rights', href: '/know-your-rights' },
+  { name: 'AI-Lawyer', href: '/ai-lawyer' },
+];
 
   // Handle nav click - force refresh if already on the page
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
@@ -43,7 +44,7 @@ export function Navbar() {
               <Scale className="w-5 h-5 text-white" />
             </div>
             <div className="flex flex-col">
-              <span className="text-xl font-bold text-neutral-900 leading-tight">VidhiSetu</span>
+              <span className="text-xl font-bold text-neutral-900 leading-tight">Law Genius</span>
               <span className="text-xs text-neutral-500 font-medium tracking-wide hidden sm:block">Legal Help Made Simple</span>
             </div>
           </Link>
