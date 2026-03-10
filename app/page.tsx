@@ -117,26 +117,30 @@ export default function Home() {
             </p>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row gap-3">
-              <Link
-                href="/chat"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white text-neutral-900 font-semibold rounded-xl hover:bg-neutral-100 transition-all group"
-              >
-                <MessageSquare className="w-5 h-5" />
-                Start Free Consultation
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-              </Link>
-              
-              {!user && (
-                <button
-                  onClick={signInWithGoogle}
-                  className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-xl border border-white/20 hover:bg-white/20 transition-all"
-                >
-                  <LogIn className="w-5 h-5" />
-                  Sign In with Google
-                </button>
-              )}
-            </div>
+         <div className="flex flex-col sm:flex-row gap-3">
+
+  <a
+    href="https://services.ecourts.gov.in/ecourtindia_v6/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white text-neutral-900 font-semibold rounded-xl hover:bg-neutral-100 transition-all group"
+  >
+    <MessageSquare className="w-5 h-5" />
+    Know Your Case Status
+    <ArrowRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+  </a>
+
+  {!user && (
+    <button
+      onClick={signInWithGoogle}
+      className="inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-white/10 backdrop-blur-sm text-white font-semibold rounded-xl border border-white/20 hover:bg-white/20 transition-all"
+    >
+      <LogIn className="w-5 h-5" />
+      Sign In with Google
+    </button>
+  )}
+
+</div>
 
             {/* Stats */}
               <div className="flex flex-wrap gap-6 sm:gap-8 mt-12 pt-8 border-t border-white/10">
@@ -184,11 +188,7 @@ export default function Home() {
                   href={feature.href}
                   className={`group relative bg-white rounded-2xl p-6 border ${feature.borderColor} ${feature.hoverBorder} transition-all hover:shadow-lg`}
                 >
-                  {feature.comingSoon && (
-                    <span className="absolute top-4 right-4 px-2 py-1 text-[10px] font-semibold bg-neutral-100 text-neutral-500 rounded-full">
-                      Coming Soon
-                    </span>
-                  )}
+                 
                   {feature.mostPopular && (
                     <span className="absolute top-4 right-4 px-2 py-1 text-[10px] font-semibold bg-orange-50 text-orange-500 rounded-full border border-orange-100">
                       Most Popular
@@ -207,10 +207,7 @@ export default function Home() {
                     {feature.description}
                   </p>
 
-                  <span className="inline-flex items-center text-sm font-medium text-orange-600 group-hover:text-orange-700">
-                    {feature.comingSoon ? 'Coming Soon' : 'Explore'}
-                    <ArrowRight className="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" />
-                  </span>
+                 
                 </Link>
               );
             })}
